@@ -1,0 +1,9 @@
+__pycache__/ 
+*.pyc 
+*.db-shm 
+*.db-wal 
+backup/ 
+export/ 
+datos/escritos.db 
+.DS_Store 
+Thumbs.db 
